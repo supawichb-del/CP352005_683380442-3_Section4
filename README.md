@@ -1,9 +1,11 @@
 # CP352005 Computer Networks
 
-## Student Information
-- Student ID: 683380442-3
-- Section: 4
-- Name: Supawich
+## 👤 ข้อมูลนักศึกษา (Student Information)
+
+- **ชื่อ - นามสกุล:** นายศุภวิชญ์ บุตรตรา
+- **รหัสนักศึกษา:** 683380442-3
+- **กลุ่มเรียน (Section):** Section 4
+- **อีเมลมหาวิทยาลัย:** supawich.b@kkumail.com
 
 ## Course Repository
 This repository contains assignments,
