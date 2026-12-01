@@ -9,24 +9,25 @@
 This repository contains assignments,
 laboratory works and group activities.
 
-# Submission Tracking
+## 📋 ตารางติดตามการส่งงาน (Submission Tracking)
 
-## 1. Assignments
+### 1. การบ้าน (Assignments)
+| รหัสงาน | หัวข้องาน | ไฟล์ที่ส่ง | สถานะ | ลิงก์ตรวจงาน |
+| :---: | :--- | :---: | :---: | :---: |
+| **ASS01** | Assignment 1: Introduction to Network Topology | PDF / PKT | 🟡 Pending | [ดูงานในโฟลเดอร์](ASSIGNMENTS/ASS01/) |
+| **ASS02** | Assignment 2: Subnetting & Router Configuration | PDF, PKT | 🟢 Completed | [ดูงานในโฟลเดอร์](ASSIGNMENTS/ASS02/) |
+| **ASS03** | Assignment 3: Switching & VLANs | - | ⚪ Not Started | - |
 
-| Assignment | Description | Status | Submission |
-|---|---|---|---|
-| ASS01 | Assignment 1 | Pending | [View](./ASSIGNMENTS/ASS01/) |
-| ASS02 | Assignment 2 | Pending | [View](./ASSIGNMENTS/ASS02/) |
+### 2. งานปฏิบัติการ (Laboratory)
+| รหัสแลป | หัวข้อปฏิบัติการ | ไฟล์ที่ส่ง | สถานะ | ลิงก์ตรวจงาน |
+| :---: | :--- | :---: | :---: | :---: |
+| **LAB01** | Lab 1: Basic Packet Tracer & Cable Types | - | ⚪ Not Started | [ดูงานในโฟลเดอร์](LABORATORY/) |
+| **LAB02** | Lab 2: IP Addressing & Configuration | - | ⚪ Not Started | [ดูงานในโฟลเดอร์](LABORATORY/) |
 
-## 2. Laboratory
+### 3. ใบประกาศนียบัตร (Certificates)
+| ลำดับ | รายชื่อหลักสูตร / สถาบัน | สถาบันผู้ออกบัตร | สถานะ | เอกสารอ้างอิง |
+| :---: | :--- | :---: | :---: | :---: |
+| 1 | CCNA: Enterprise Networking, Security, and Automation | Cisco Networking Academy | 🟢 Completed | [ดูใบประกาศ](CERTIFICATE/) |
 
-| Laboratory | Description | Status | Submission |
-|---|---|---|---|
-| LAB01 | Laboratory 1 | Pending | [View](./LABORATORY/LAB01/) |
-| LAB02 | Laboratory 2 | Pending | [View](./LABORATORY/LAB02/) |
+*หมายเหตุสถานะ: 🟢 Completed (ส่งแล้ว) | 🟡 In Progress / Pending (กำลังดำเนินการ) | ⚪ Not Started (ยังไม่เริ่ม)*
 
-## 3. Certificates
-
-| No. | Certificate | Status |
-|---|---|---|
-| 1 | Certificate 1 | Pending |
